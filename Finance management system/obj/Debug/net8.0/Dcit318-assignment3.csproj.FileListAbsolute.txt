@@ -1,0 +1,14 @@
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\bin\Debug\net8.0\Dcit318-assignment3.exe
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\bin\Debug\net8.0\Dcit318-assignment3.deps.json
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\bin\Debug\net8.0\Dcit318-assignment3.runtimeconfig.json
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\bin\Debug\net8.0\Dcit318-assignment3.dll
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\bin\Debug\net8.0\Dcit318-assignment3.pdb
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\obj\Debug\net8.0\Dcit318-assignment3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\obj\Debug\net8.0\Dcit318-assignment3.AssemblyInfoInputs.cache
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\obj\Debug\net8.0\Dcit318-assignment3.AssemblyInfo.cs
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\obj\Debug\net8.0\Dcit318-assignment3.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\obj\Debug\net8.0\Dcit318-assignment3.dll
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\obj\Debug\net8.0\refint\Dcit318-assignment3.dll
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\obj\Debug\net8.0\Dcit318-assignment3.pdb
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\obj\Debug\net8.0\Dcit318-assignment3.genruntimeconfig.cache
+C:\Users\ADMIN\source\repos\akotoboadi\dcit318-assignment3-11255826\dcit318-assignment3-11255826\Finance management system\obj\Debug\net8.0\ref\Dcit318-assignment3.dll

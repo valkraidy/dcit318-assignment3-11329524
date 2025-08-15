@@ -1,0 +1,32 @@
+[
+  {
+    "Id": 1,
+    "Name": "USB Cable",
+    "Quantity": 100,
+    "DateAdded": "2025-08-14T13:51:12.4194244+00:00"
+  },
+  {
+    "Id": 2,
+    "Name": "HDMI Cable",
+    "Quantity": 60,
+    "DateAdded": "2025-08-14T13:51:12.4197618+00:00"
+  },
+  {
+    "Id": 3,
+    "Name": "SSD 1TB",
+    "Quantity": 25,
+    "DateAdded": "2025-08-14T13:51:12.4197636+00:00"
+  },
+  {
+    "Id": 4,
+    "Name": "Keyboard",
+    "Quantity": 40,
+    "DateAdded": "2025-08-14T13:51:12.4197637+00:00"
+  },
+  {
+    "Id": 5,
+    "Name": "Mouse",
+    "Quantity": 55,
+    "DateAdded": "2025-08-14T13:51:12.4197638+00:00"
+  }
+]
